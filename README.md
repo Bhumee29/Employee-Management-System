@@ -82,9 +82,9 @@ Employee-MS/
 
 ## 👩‍💻 Author
 
-Your Name
+Bhumee Marathe
 
----
+
 
 ## 📄 License
 
